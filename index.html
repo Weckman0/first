@@ -1,69 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=circle" />
-
-</head>
-<body>
-<h1>Welcome</h1>
-
-<div class="container">
-     <p>
-   <span class="highlight-bolt"> Hello world! My name is Artem</span>, I am 17 years old,I am a <br>beginner programmer from Ukraine.<span class="highlight-bolt">This is my first work,<br>completely made by me.</span> This page is about me.</p>
-</div>
-
-
-
-
-<h3>My Links</h3>
-<div class="container3">
-    <a href="#!">GitHub</a>
-    <a href="#!">Telegram</a>
-    <a href="#!">Facebook</a>
-    <a href="#!">Instagram</a>
-    <a href="#!">Steam</a>
-</div>
-
-
-
-<h4>My Favorite:</h4>
-<div class="container4">
-    <a href="#!">Films: The Godfather(1/2)</a>
-    <a href="#!">Cartoon:Toy Story</a>
-    <a href="#!">Series: Stranger Things</a>
-    <a href="#!">Game: CS2</a>
-
-</div>
-
-
-
-
-
-
-
-<h2 class="top-space">About Me</h2>
-<p class="section-text">Hi! My name is Artem, I’m 17 years old. <br> I’m a beginner web developer from Ukraine. <br> I enjoy building websites and learning new <br> things. <br> This is my first project, fully created by me.</p>
-
-<h2>My Skills</h2>
-<p class="section-text">What I already know: <br> HTML & CSS <br> Basic website layout <br> Working with design mockups <br> Responsive design basics <br> Attention to detail</p>
-
-<h2>What I'm Learning</h2>
-<p class="section-text">Currently learning: <br> JavaScript <br> Git & GitHub <br> Responsive layouts (Flexbox / Grid) <br> Creating interactive elements <br> Writing clean and structured code</p>
-
-<h2>My Goals</h2>
-<p class="section-text">My future goals: <br> Build my own portfolio <br> Learn to create full websites <br> Start learning React <br> Get an internship <br> Become a professional front-end developer</p>
-
-<div class="container2"></div>
-<div class="heading"></div>
-
-</body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Portfolio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=circle"
+        />
+    </head>
+    <body>
+        <header>
+            <h1>Welcome</h1>
+        </header>
+        <main>
+            <section class="about">
+                <article class="card">
+                    <p>
+                        Hello world! My name is
+                        <span class="highlight">Artem</span>, I am 17 years
+                        old,I am a beginner programmer from Ukraine.This is my
+                        first work, completely made by me. This page is about
+                        me.
+                    </p>
+                </article>
+                <article class="card">
+                    <h2>About Me</h2>
+                    <p>
+                        Hi! My name is Artem, I’m 17 years old. I’m a beginner
+                        web developer from Ukraine. I enjoy building websites
+                        and learning new things. This is my first project, fully
+                        created by me
+                    </p>
+                </article>
+                <article class="card">
+                    <h2>My Skills</h2>
+                    <h3>What i already know:</h3>
+                    <ul>
+                        <li>HTML & CSS</li>
+                        <li>Basic website layout</li>
+                        <li>Working with design mockups</li>
+                        <li>Responsive design basics</li>
+                        <li>Attention to detail</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h2>What I'm learning</h2>
+                    <h3>Currently learning:</h3>
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>Git & Github</li>
+                        <li>Responsiva layouts (Flexbox/Grid)</li>
+                        <li>Creating interactive elements</li>
+                        <li>Writing clean and structured code</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h2>My Goals</h2>
+                    <h3>My future goals:</h3>
+                    <ul>
+                        <li>Build my own portfolio</li>
+                        <li>Learn how to create full websites</li>
+                        <li>Start learning React</li>
+                        <li>Get an intership</li>
+                        <li>Become a professional front-end developer</li>
+                    </ul>
+                </article>
+            </section>
+            <div class="divider"></div>
+            <aside class="sidebar">
+                <section class="social">
+                    <h2>Socials</h2>
+                    <ul class="social-links">
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="#">Telegram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Steam</a></li>
+                    </ul>
+                </section>
+                <section class="favorites">
+                    <h2>My Favorites</h2>
+                    <ul>
+                        <li>
+                            <span class="category">Movies:</span>The Godfather
+                            (1/2)
+                        </li>
+                        <li>
+                            <span class="category">Cartoons:</span>Toy Story
+                        </li>
+                        <li>
+                            <span class="category">Series:</span>Stranger Things
+                        </li>
+                        <li><span class="category">Games:</span>CS2</li>
+                    </ul>
+                </section>
+            </aside>
+        </main>
+        <footer>Rewritten from scratch by @alexoshowo</footer>
+    </body>
 </html>

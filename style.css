@@ -1,159 +1,130 @@
-body{
-    background-color: #1C1C1C;
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    position: relative;
 }
-h1{
-     font-family: 'Playfair Display SC';
-    margin-left: 57px;
-    margin-top: 100px;
-    margin-bottom: 0px; 
-    font-size: 55px;
-    color: #FF3C38;
-
+html {
+    font-size: 14pt;
 }
-.container{
-    margin-top: 0;
-    padding-top: 0;
+body {
+    background-color: #1c1c1c;
+    font-family: "Lato";
+}
+h1 {
+    font-family: "Playfair Display SC";
+    font-size: 4rem;
+    color: #ff3c38;
 }
 
-p{
-    font-family: 'Lato';
-    margin-left: 141px;
-    font-size: 20px;
-    margin-top: 0;
-    color: #303030;
-
+p {
+    font-family: "Lato";
+    font-size: 1rem;
+    color: #c2c2c2;
+    padding-left: 10%;
+    max-width: 90%;
 }
 
-h2{
-    font-family: 'Playfair Display SC';
-    margin-top: ;
-margin-left: 57px;
-font-size: 25px;
-color: #FF3C38;
+h2 {
+    font-family: "Playfair Display SC";
+    font-size: 2rem;
+    line-height: 1;
+    padding-bottom: 8px;
+    color: #ff3c38;
 }
-.highlight-bolt {
-    color: #FF3C38;
+.highlight {
+    color: #ff3c38;
     font-weight: bold;
 }
-.heading{ /*чтобы сделать линию нам надо создать в html тег с названием heading*/
-
-}
-p.section-text{
-   font-size: 25px !important ; 
-   color: #FF3C38;
-}
-.top-space{
-        margin-top: 77px;
-    }
 
 h2::before {
-  content: "circle";
-  font-family: 'Material Symbols Outlined';
-  font-weight: 400;
-  font-style: normal;
-  font-size: 24px;
-  vertical-align: middle;
-  margin-right: 10px;
-  color:#FF3C38;
-  display: inline-block;
-  line-height: 1;
-  font-variation-settings: 'FILL' 1;
-  display: inline-block;
-  line-height: 1;
+    content: "circle"; /* correct: icon name as content */
+    font-family: "Material Symbols Outlined";
+    font-variation-settings:
+        "FILL" 1,
+        "wght" 400,
+        "GRAD" 0,
+        "opsz" 24;
+    font-size: 0.9rem;
+    color: #ff3c38;
+    vertical-align: middle;
+    display: inline-block;
+    margin-right: 0.4rem;
+    line-height: 0;
+    vertical-align: middle;
 }
 
-.container3{
-
-    position: absolute;
-    right: 350px;
-    top: 350px;
-    display:flex;
-    flex-direction: row;
- gap: 100px;
-    
+h3 {
+    color: #ff3c38;
+    font-size: 1.5rem;
+    font-family: "Lato";
+    padding-bottom: 4px;
+    padding-left: 60px;
 }
 
-.container3 a{
-    color: white;
-    text-decoration: none;
-    font-family: 'Lato';
-    font-size: 25px;
-    
+ul {
+    list-style-type: none;
+    padding: 0;
+    padding-left: 10%;
+    max-width: 90%;
 }
-.container3::before{
- content: "circle";
-  font-family: 'Material Symbols Outlined';
-  font-size: 25px;
-  color:#FF3C38;
-  font-variation-settings: 'FILL' 1;
-
-  position: absolute;
-  top: 0px;
-  left: -127px;
+li {
+    font-family: "Lato";
+    font-size: 1rem;
+    color: #c2c2c2;
 }
-
-
-h3{
-    color: #FF3C38;
- font-size: 25px;
-font-family: 'Playfair Display SC';
-position: absolute;
-right: 725px;
-top: 250px;
+header {
+    width: 1200px;
+    margin: auto;
+    margin-top: 64px;
 }
-
-.container4{
+main {
+    width: 1200px;
+    margin: auto;
     display: flex;
-position: absolute;
-right: 935px;
-top: 550px;
-flex-direction: column;
+    flex-direction: row;
+    gap: 24px;
+}
+.about {
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+aside {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: relative;
 }
 
-.container4 a{
-      color: white;
+.divider {
+    width: 2px;
+    background: #ff3c38;
+    border-radius: 2px;
+    align-self: stretch;
+    margin-left: -48px;
+}
+.category {
+    color: #b2b2b2;
+    font-weight: bold;
+    padding-right: 4px;
+}
+
+.social-links {
+    color: #c2c2c2;
+    font-family: "Lato";
     text-decoration: none;
-    font-family: 'Lato';
-    font-size: 25px; 
-    gap: 100px; 
+    font-size: 1rem;
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
 }
 
-
-
-.container4::before{
- content: "circle";
-  font-family: 'Material Symbols Outlined';
-  font-size: 25px;
-  color:#FF3C38;
-  font-variation-settings: 'FILL' 1;
-  position: absolute;
-  top: 0px;
-  left: -125px;
-
+a {
+    color: #c2c2c2;
+    text-decoration: none;
 }
-
-h4{
-    color: #FF3C38;
- font-size: 25px;
-font-family: 'Playfair Display SC';
-position: absolute;
-right: 670px;
-top: 450px;
-}
-
-
-
-.heading::after{
-    position: absolute;
-    content: "";
-    width: 3px;
-    height: 1000px;
-    display: block;
-    background-color: #ff4c4c;
-    left: 1170px;
-    top: 300px;
-   
+a:active {
+    color: #c2c2c2;
 }
